@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+opencv-python-headless
+numpy
+Pillow
+pyttsx3
+gTTS
+python-multipart
+python-dotenv

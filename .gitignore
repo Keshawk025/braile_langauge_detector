@@ -1,0 +1,94 @@
+# ==========================================
+# Root .gitignore for BrailleVision
+# ==========================================
+
+# Operating System
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+# Python packaging & virtualenvs
+/lib/
+/lib64/
+!frontend/lib/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Environment Variables & Secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.pem
+*.key
+
+# Keep .env.example files committed
+!.env.example
+!backend/.env.example
+
+# Node & Next.js
+node_modules/
+frontend/node_modules/
+.next/
+frontend/.next/
+out/
+frontend/out/
+.vercel
+frontend/.vercel
+*.tsbuildinfo
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Test and coverage artifacts
+coverage/
+.coverage
+htmlcov/
+.pytest_cache/
+test_preprocessed.jpg
+test_annotated.jpg
+
+# Datasets (Keep directories via .gitkeep, ignore runtime captured data)
+backend/dataset/images/*
+!backend/dataset/images/.gitkeep
+backend/dataset/labels/*
+!backend/dataset/labels/.gitkeep
+backend/dataset/yolo_labels/*
+!backend/dataset/yolo_labels/.gitkeep
